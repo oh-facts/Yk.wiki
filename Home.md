@@ -2,6 +2,9 @@ Welcome to the Yk wiki!
 
 We will call this YiKi henceforth.
 
+Open an issue if you want to report a bug / crash / crime.
+Download sdk and enable validation errors (check `ykr_common.h`) for detailed errors.
+
 # Known Issues
 1. Non discrete gpus will likely crash since I create more descriptors than allocator allows and only discrete gpus (at least my gpu) has fallback for this. Will fix over weekend
 
@@ -10,3 +13,5 @@ We will call this YiKi henceforth.
 Both these issues are very very trivial to fix. I was able to fix them myself with 2 loc on a different computer where this failed.
 
 However I am busy until the weekend.
+
+**I made the changes anyway. It should work now.**
