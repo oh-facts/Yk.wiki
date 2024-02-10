@@ -15,3 +15,5 @@ Look at `defines.h` for other debug macros.
 
 ## Known Issues
 1. None. I am the smartest man alive and dead. I am in quantum superposition.
+
+As of now, the dev2 branch is more stable than main. I am too lazy to polish up for a main release. So look at dev2 branch for fixed shaders.
